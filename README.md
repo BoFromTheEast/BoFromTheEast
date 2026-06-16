@@ -28,8 +28,6 @@ Here are some ideas to get you started:
     🌱Writing code one step at a time 
 </div>
 
-## Portfolio:
-<a href="https://bohtetoo.com" target="_blank" rel="noopener noreferrer">bohtetoo.com</a>
 
 
 ## 🌐 Socials:
