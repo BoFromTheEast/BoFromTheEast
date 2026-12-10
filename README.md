@@ -12,7 +12,6 @@ bo@github:~$ ./socials.sh
 ```
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bo-h-oo)
-[![Profile Views](https://visitcount.itsvg.in/api?id=BoFromTheEast&icon=5&color=0)](https://visitcount.itsvg.in)
 
 ### ⚡ Core Technologies
 
